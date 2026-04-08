@@ -1,0 +1,11 @@
+---
+alwaysApply: true
+---
+
+## Smart Crop Advisory – Project Structure
+
+- **Backend entrypoint**: The Node/Express backend starts from [`backend/src/index.ts`](mdc:backend/src/index.ts).
+- **Frontend entrypoint**: The React app is bootstrapped from [`frontend/src/main.tsx`](mdc:frontend/src/main.tsx) and root component [`frontend/src/App.tsx`](mdc:frontend/src/App.tsx).
+- **Configuration**: Shared, non-secret config and docs should live under the `config/` and `docs/` directories at the workspace root.
+- **Editor / tooling**: Cursor-specific rules live in `.cursor/rules`. This rule describes how the project is organized.
+
